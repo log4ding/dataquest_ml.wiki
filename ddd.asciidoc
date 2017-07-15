@@ -1,2 +1,4 @@
-NOTE: mae_one: 7.5 | rmse_one: 7.90569415042
-NOTE: mae_two: 62.5| rmse_two: 235.823026865
+NOTE: mae_one: 7.5 
+rmse_one: 7.90569415042
+mae_two: 62.5
+rmse_two: 235.823026865
