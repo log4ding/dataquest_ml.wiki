@@ -1,3 +1,4 @@
+image::https://s3.amazonaws.com/dq-content/train_test_split.png[aaa]
 NOTE: mae_one: 7.5 
 rmse_one: 7.90569415042
 mae_two: 62.5
